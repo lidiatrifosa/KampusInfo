@@ -2,14 +2,6 @@
 
 Platform informasi kampus terpusat berbasis web yang mengagregasi pengumuman, event, lowongan magang, beasiswa, dan kegiatan organisasi dalam satu tempat. Dirancang untuk memudahkan mahasiswa dan civitas akademika dalam mengakses informasi kampus secara cepat, mudah, dan terorganisir.
 
-## 👥 Anggota Kelompok
-
-| NIM | Nama |
-|-----|------|
-| 235150707111026 | 	LISHA KHAERUNNISWAH  |
-| 245150701111020 | LIDIA TRIFOSA SIMANGUNSONG |
-| 245150707111015 | DEWI LESTARI TAMPUBOLON |
-
 ## 🚀 Fitur
 
 ### Fitur Wajib
